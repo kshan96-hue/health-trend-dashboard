@@ -1,0 +1,785 @@
+{
+ "date": "2026-W48",
+ "period": "weekly",
+ "range": {
+  "start": "2026-11-23",
+  "end": "2026-11-29"
+ },
+ "header": {
+  "eyebrow": "2026-W48 (11/23~11/29) · 첫 주간 리포트 · 누적형 리포트",
+  "title": "🗓 건강기능식품 시장 트렌드 — 주간 결산",
+  "lede": "직전 7일(11/23~11/29) 가운데 <b>일일 리포트가 있는 날은 11/25·26·27 사흘</b>입니다(주말 브리핑 제외, 11/23~24·28~29는 일일 리포트 없음). 이 사흘과 주말 보도로 <b>신제품 14건</b>, <b>규제 4건</b>, <b>원료 3건</b>을 확인했습니다. 이번 주의 결론은 <b>&lsquo;표시와 서류의 주(週)&rsquo;</b>입니다 — AI 가상 전문가 처분 기준이 확정되고, 수입·수출 서류가 정비 예고됐고, 알레르기 미표시로 한 제품이 회수됐습니다.",
+  "badges": [
+   {
+    "tone": "strong",
+    "text": "일일 3일 집계",
+    "sub": "11/25 · 26 · 27"
+   },
+   {
+    "text": "신제품 14건",
+    "sub": "건기식 6 · 건강식품 8"
+   },
+   {
+    "text": "규제 4건",
+    "sub": "공포 1 · 입법예고 2 · 회수 1"
+   },
+   {
+    "text": "검색 1위 고정",
+    "sub": "오메가3 · 3회 연속"
+   },
+   {
+    "text": "쿠팡 주 후반 고정",
+    "sub": "11/26~30 순서 동일"
+   }
+  ]
+ },
+ "englishBriefing": {
+  "title": "Korea Health Supplement Market — Weekly Wrap, Week 48 of 2026",
+  "duration": "10문장 · 약 1분 30초 (1.0x 기준)",
+  "sentences": [
+   "This is the first weekly wrap of the Korea health supplement market, for the week of November twenty-third to twenty-ninth.",
+   "Only three of those seven days carry a daily report, November twenty-fifth through twenty-seventh, so treat this as a three-day aggregate with weekend coverage folded in.",
+   "The week's theme is labelling and paperwork.",
+   "The revised enforcement decree for food labelling took effect on November twenty-seventh, adding an administrative penalty of a fifteen-day business suspension for AI-generated virtual experts recommending products.",
+   "The same decree tightened shrinkflation and added sesame, perilla, almond and cashew to allergen labelling from 2028.",
+   "Two days later, the ministry proposed cutting import paperwork and issuing English-language business licences within three days, open for comment until January.",
+   "On the market side, fourteen brands launched or reported new products, six in supplements and eight in health foods and drinks, spread across tablets, sticks, film, syrup, cheese, sauce and a protein drink.",
+   "Ingredients moved in the countryside rather than the lab: royal elm bark won a dual muscle claim, Mungyeong's omija and soybean complex secured an exclusive patent licence, and Jeonbuk's gastrodia extract was already approved for memory in October.",
+   "Search held still at the top, with omega-three first for a third straight session, but sleep and patient nutrition each climbed two places inside the week.",
+   "Commerce ended the week frozen: Coupang's top ten kept the same order from November twenty-sixth through the thirtieth, while Naver's ranking page ended the week showing paid placements in all five top slots."
+  ]
+ },
+ "views": {
+  "summary": [
+   {
+    "kind": "kpis",
+    "title": "주간 핵심 지표 4",
+    "tag": "W48",
+    "desc": "사흘치 일일 리포트에서 뽑은 주간 값입니다. 시장 규모·구매율은 회차 간 변동이 없는 기준값이라 그대로 인용했습니다.",
+    "items": [
+     {
+      "label": "① 신제품 — 주중 확인",
+      "value": "14",
+      "unit": "브랜드",
+      "delta": "<span class=\"mini-tag mt-indigo\">건기식 6 · 건강식품 8</span>11/23~29",
+      "foot": [
+       "제형: 정제·분말스틱·구강용해필름·이중제형·액상·청·치즈·소스·음료",
+       "2종·3종·4종 구성까지 세면 <b>제품 수 20건 이상</b>",
+       "가격 공개는 1건도 없음(전부 미확인)"
+      ]
+     },
+     {
+      "label": "② 규제 — 이번 주",
+      "value": "4",
+      "unit": "건",
+      "delta": "<span class=\"mini-tag mt-amber\">공포 1 · 예고 2 · 회수 1</span>",
+      "foot": [
+       "11/26 공포: AI 가상전문가 처분·슈링크·알레르기 4종",
+       "11/23·11/27 입법예고: 영문 허가증 3일 / 수입 서류 정비",
+       "11/27 회수: 우유(유당) 미표시 1,976kg"
+      ]
+     },
+     {
+      "label": "③ 검색 — 주중 이동",
+      "value": "▲2",
+      "unit": "멜라토닌",
+      "delta": "<span class=\"mini-tag mt-up\">10위 → 8위</span>1회차 → 3회차",
+      "foot": [
+       "뉴케어구수한맛 11→9 (환자식)",
+       "하스카프베리 17→14 (▲3, 주중 최대)",
+       "비타민D 8→10 · 베르베린 9→11 (각 ▼2)"
+      ]
+     },
+     {
+      "label": "④ 커머스 — 주 후반 고정",
+      "value": "2",
+      "unit": "일 고정",
+      "delta": "<span class=\"mini-tag mt-indigo\">11/26~27 구성·순서 동일</span>이후 11/30까지 유지",
+      "foot": [
+       "주 초 재편: 고려은단 비타민C가 2위로 진입(11/26)",
+       "이후 바뀐 것은 가격·리뷰 수뿐",
+       "네이버 랭킹순은 주말에 <b>상위 5건 전부 광고</b>로 마감"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "headlines",
+    "title": "이번 주 한 줄 결산",
+    "tag": "4",
+    "items": [
+     {
+      "h": "표시·광고의 주였습니다 — 처분 기준이 붙고, 서류가 줄었습니다",
+      "html": "11/26 <b>식품표시광고법 시행규칙</b>이 공포돼 11/27부터 AI 가상 전문가 부당광고에 <b>행정처분</b>(1차 영업정지 15일/7일)이 붙었습니다. 같은 규칙에 슈링크플레이션 미표시 처분 강화와 알레르기 4종 추가(2028)가 들어갔습니다. 반대 방향의 정비도 있었습니다 — 11/23 <b>영문 영업허가증 3일 발급</b>, 11/27 <b>수입 서류 보관 의무 폐지</b>가 입법예고됐습니다."
+     },
+     {
+      "h": "회수 1건이 그 규칙을 실제로 보여 줬습니다",
+      "html": "11/27 &lsquo;더 빼네 샤인머스캣맛&rsquo;이 <b>우유(유당) 미표시</b>로 판매 중단·회수됐습니다(1,976kg). 새로 추가되는 4종(참깨·들깨·아몬드·캐슈너트)이 아니라 <b>이미 있던 기준</b>을 어긴 사례입니다. 이번 주 라벨 점검은 &lsquo;2028년 대비&rsquo;가 아니라 <b>&lsquo;지금 빠진 것&rsquo;</b>에서 출발해야 한다는 신호입니다."
+     },
+     {
+      "h": "원료는 실험실이 아니라 지자체에서 움직였습니다",
+      "html": "<b>왕느릅나무</b>(닥터오레고닌, 제2026-35호, 근력·근기능)에 이어 <b>문경 오미자·콩</b>(제2026-11호, 식후 혈당, 11/27 특허 전용실시권)과 <b>전북 천마</b>(제2026-34호, 기억력)가 사업화 단계로 넘어갔습니다. 11/29에는 농진청이 <b>소재 71종·특허 106건</b> 디렉토리를 공개했습니다. 국산 원료의 <b>공급 표(table)</b>이 이번 주에 갖춰진 셈입니다."
+     },
+     {
+      "h": "제형은 &lsquo;물 없이&rsquo;와 &lsquo;한 병에&rsquo;로 갈렸습니다",
+      "html": "필름(정관장)·1정 복합(뉴온)·누룽지맛 분말스틱(안국약품 PS)이 <b>물과 용기를 없애는</b> 쪽이라면, 155mL 병(키레토)·350mL 단백질 40g(빙그레)·300mL 환자식(당플랜 BIG)은 <b>한 번에 마시는 양을 고정</b>하는 쪽입니다. 두 방향 모두 &lsquo;섭취 장면을 짧게&rsquo; 만드는 같은 목적입니다."
+     }
+    ]
+   },
+   {
+    "kind": "strip",
+    "title": "주간 숫자",
+    "tag": "2026-W48",
+    "cells": [
+     {
+      "b": "3일",
+      "s": "일일 리포트 보유 (11/25·26·27)"
+     },
+     {
+      "b": "14",
+      "s": "신제품 브랜드 수"
+     },
+     {
+      "b": "26종",
+      "s": "알레르기 표시 (2028~)"
+     },
+     {
+      "b": "1,976kg",
+      "s": "회수 대상 생산량"
+     },
+     {
+      "b": "2조원",
+      "s": "에브리타임 누적 매출"
+     },
+     {
+      "b": "9.9만→40만",
+      "s": "코스트코 영상 조회 (3일간)"
+     },
+     {
+      "b": "6.128조원",
+      "s": "국내 건기식 시장 (기준값)"
+     },
+     {
+      "b": "4,524억원",
+      "s": "건기식 수출 2025 (+19.0%)"
+     }
+    ],
+    "note": "&lsquo;3일&rsquo;은 이번 주 7일 중 일일 리포트가 실제로 있는 날입니다. 나머지 4일(11/23·24·28·29)은 주말·휴일 제외 규칙과 운영 시작 시점 때문에 리포트가 없습니다. 시장 규모·수출은 회차 간 변하지 않는 <b>기준값</b>이며 이번 주 새로 측정한 값이 아닙니다."
+   },
+   {
+    "kind": "fitlens",
+    "title": "아하핏 적합함 렌즈 — 주간 총평",
+    "tag": "판단 기준",
+    "desc": "한 주를 세 기준으로만 되짚습니다. 제형은 수단이고, 판단은 품질·기능·가격에서 합니다.",
+    "criteria": [
+     {
+      "no": "01",
+      "h": "적합한 품질",
+      "q": "내 가족이 먹어도 되는가",
+      "html": "이번 주 품질은 <b>라벨에서</b> 갈렸습니다. AI 가상 전문가 광고에 처분 기준이 붙고(11/27), 유당을 쓰고 우유 표시를 빠뜨린 제품이 회수됐습니다(1,976kg). 반대로 수입업자의 인정서·심의필증 <b>보관 의무</b>는 사라집니다. 보관이 줄어도 <b>확인 책임</b>은 남습니다 — 이번 주의 결론은 &lsquo;덜 보관, 더 확인&rsquo;입니다."
+     },
+     {
+      "no": "02",
+      "h": "적합한 기능",
+      "q": "필요한 효능이 분명한가",
+      "html": "한 주 동안 인정된 기능성은 <b>근력·근기능</b>(왕느릅나무), <b>식후 혈당</b>(오미자·콩), <b>기억력</b>(천마), <b>기억력</b>(솔티스 카르세틴), <b>관절</b>(유한 관절유산균), <b>다리 부기</b>(가자)입니다. 전부 <b>한 부위·한 지표</b>로 설명됩니다. 검색에서도 멜라토닌(수면)·뉴케어(환자식)가 올라 <b>설명이 짧은 것</b>이 이깁니다."
+     },
+     {
+      "no": "03",
+      "h": "적합한 가격",
+      "q": "부담 없이 꾸준히 살 수 있는가",
+      "html": "쿠팡 상위 10위가 <b>주 후반 내내 고정</b>되고 가격만 1% 안팎 흔들렸습니다. 같은 주에 유한양행×대한약사회의 <b>약국용 실속형 건기식 12종</b>이 팜엑스포에 나왔고, 네이버 랭킹은 <b>광고 5건</b>으로 마감했습니다. 가격 경쟁은 &lsquo;얼마인가&rsquo;가 아니라 <b>&lsquo;노출을 사지 않고도 단위당 얼마인가&rsquo;</b>의 문제로 옮겨갔습니다."
+     }
+    ],
+    "quote": "아하핏의 기준은 제 가족에게 적합한 것 — <b>적합한 품질, 적합한 기능, 적합한 가격</b>. 그리고 &lsquo;건강한 삶을 누릴 평등한 기회&rsquo;입니다.",
+    "quoteSrc": "ahai.co.kr 아하핏 소개 (2014-10-24)",
+    "principle": "<b>제형 불문 원칙.</b> 이번 주 제형은 정제·캡슐·분말스틱·구강용해필름·이중제형·액상·청·치즈·소스·음료·환자식까지 열한 갈래로 흩어졌습니다. 어느 하나가 우세하다고 읽지 않고, 같은 잣대를 댑니다."
+   },
+   {
+    "kind": "cards",
+    "cols": 2,
+    "title": "이번 주 MD 실무 결산",
+    "tag": "해석",
+    "items": [
+     {
+      "pill": "기회",
+      "pcls": "g",
+      "h": "수입·수출 서류가 한 주에 양쪽으로 정비됐습니다",
+      "html": "수입: 인정서·심의필증 <b>보관 의무 폐지</b>, 유통이력 등록기준 수입액 전환. 수출: <b>영문 영업허가증 3일</b> 발급, 유통전문판매업 포함. 테스트 수입(해외 고함량 프로바이오틱스 등)과 해외 바이어 응대가 <b>같은 주에 가벼워지는</b> 방향입니다. 둘 다 입법예고 단계이므로 <b>확정 전에는 효력이 없습니다</b>.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip mid\">기능 해당없음</span><span class=\"fitchip on\">가격 적합</span>"
+     },
+     {
+      "pill": "리스크",
+      "pcls": "r",
+      "h": "알레르기 표시는 &lsquo;현행&rsquo;부터 다시 봐야 합니다",
+      "html": "이번 주 회수는 <b>우유(유당)</b> 한 건이었고, 2028년 4종 추가와는 별개였습니다. 견과·씨앗을 쓰는 바·구미는 2028년 대비가 필요하지만, <b>유당·유청·버터파우더</b>를 쓰는 제품은 지금 점검 대상입니다. 두 시계를 <b>섞지 않는 것</b>이 이번 주의 교훈입니다.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip mid\">기능 해당없음</span><span class=\"fitchip on\">가격 적합</span>"
+     },
+     {
+      "pill": "체크",
+      "pcls": "i",
+      "h": "국산 원료 표(table)가 갖춰졌습니다",
+      "html": "왕느릅나무(근력)·오미자·콩(혈당)·천마(기억력)가 한 주에 겹쳤고, 농진청 디렉토리북이 <b>71종·106건</b>을 기능성별로 정리했습니다. 원료를 고를 때 <b>인정번호·1일 섭취량·독점 구조(전용실시권)</b>를 함께 보는 습관이 필요해졌습니다. 오미자는 2039년까지 <b>문경시 독점</b>입니다.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip on\">기능 적합</span><span class=\"fitchip mid\">가격 확인</span>"
+     },
+     {
+      "pill": "관찰",
+      "pcls": "",
+      "h": "가성비 콘텐츠가 3회 연속 1번입니다",
+      "html": "약들약 코스트코 영상이 <b>9.9만 → 21만 → 40만</b>으로 사흘 만에 네 배가 됐습니다. 같은 기간 네이버 랭킹 상위는 <b>광고가 차지</b>했습니다. 소비자는 &lsquo;어디서 사면 안 속나&rsquo;를 영상에서 묻고, 판매자는 노출을 돈으로 삽니다. 아하핏 콘텐츠를 만든다면 <b>가격 비교 형식</b>이 이 시장의 언어입니다.",
+      "note": "",
+      "fit": ""
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "title": "주간 집계 기준과 한계",
+    "items": [
+     "<b>집계 범위</b> — 2026-11-23(월)~11-29(일) ISO 48주차입니다. 이 가운데 일일 리포트는 <b>11/25(수)·11/26(목)·11/27(금) 3일</b>뿐입니다(브리핑은 주말·공휴일 제외, 11/25가 1회차). 11/23·24와 11/28·29는 일일 리포트가 없어 <b>보도 기사로만</b> 보강했습니다.",
+     "<b>다음 주간 리포트</b>는 2026-12-07(월)에 W49(11/30~12/6)로 생성됩니다. 11/30 데이터는 W49 첫 회차입니다.",
+     "<b>검색 순위</b>는 네이버 데이터랩이 30일 이동 창만 제공해 &lsquo;주간 순위&rsquo;가 아니라 <b>회차 간 스냅샷 비교</b>입니다. 1회차(10/26~11/26)와 3회차(10/28~11/28)의 차이에는 <b>창 이동 효과</b>가 섞여 있습니다.",
+     "<b>신제품 14건</b>은 브랜드 기준입니다. 2종·3종·4종 구성을 개별 제품으로 세면 20건을 넘지만, 보도된 브랜드 단위로 셌습니다.",
+     "<b>시장 규모 6.128조원·구매율 82.7%·온라인 71.6%·수출 4,524억원</b>은 1회차에 정리한 기준값으로, 이번 주 새로 측정된 값이 아닙니다(수출은 2025년 실적, +19.0%)."
+    ]
+   }
+  ],
+  "newproducts": [
+   {
+    "kind": "cards",
+    "cols": 2,
+    "title": "이번 주 신제품 — 눈에 띈 5건",
+    "tag": "14건 중",
+    "desc": "주중 확인된 14개 브랜드 가운데 제형·기능·가격 관점에서 의미가 큰 5건만 골랐습니다. 가격은 전부 미확인입니다.",
+    "items": [
+     {
+      "pill": "구강용해필름",
+      "pcls": "g",
+      "h": "KGC 정관장 &lsquo;에버타임&rsquo; — 필름 추가 (11/26)",
+      "html": "스틱·20mL 샷에 이어 <b>하루 1장 구강용해필름</b>. 물·용기 불필요, 부피 최소. 2012년 출시 이후 누적 매출 <b>2조원</b>(2026-09 공개 기준). 한 주의 &lsquo;물 없이&rsquo; 흐름을 대표하는 제품입니다.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip on\">기능 적합</span><span class=\"fitchip on\">가격 적합</span>"
+     },
+     {
+      "pill": "1정 15중 복합",
+      "pcls": "g",
+      "h": "뉴온 &lsquo;잇몸탄탄&rsquo; (11/25)",
+      "html": "1정에 <b>15종</b>을 담은 잇몸 건강 정제. 복합 원료를 여러 정으로 나누지 않고 <b>한 알</b>로 묶었습니다. 같은 주 안국약품 PS가 분말스틱으로 간 것과 대비됩니다 — 둘 다 &lsquo;한 번에&rsquo;입니다.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip on\">기능 적합</span><span class=\"fitchip mid\">가격 확인</span>"
+     },
+     {
+      "pill": "원물 스틱",
+      "pcls": "i",
+      "h": "CJ제일제당 &lsquo;맛고구마&rsquo; (11/27)",
+      "html": "껍질째 찐·구운 통고구마 스틱, 1봉 <b>70kcal</b>·식이섬유 1.5g. 맛밤(누적 5억 개)·맛콩에 이은 원물간식 3번째. 건강식품이 <b>제형(스틱)으로 편의를 설계</b>하는 사례입니다.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip mid\">기능 보통</span><span class=\"fitchip on\">가격 적합</span>"
+     },
+     {
+      "pill": "음료 155mL",
+      "pcls": "i",
+      "h": "CJ웰케어 &lsquo;키레토 레몬&rsquo; (11/23)",
+      "html": "일본 건강 서포트 음료 1위 브랜드의 국내 유통권. 155mL 유리병에 구연산·비타민C 각 <b>1,350mg</b>. 올리브영 → 코스트코 → 2027 편의점 순차 확대.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip mid\">기능 보통</span><span class=\"fitchip mid\">가격 확인</span>"
+     },
+     {
+      "pill": "청 · 당류 0g",
+      "pcls": "i",
+      "h": "시골아이 &lsquo;쌍화생강청&rsquo; 리뉴얼 (11/14 판매, 11/29 보도)",
+      "html": "황설탕을 <b>알룰로스</b>로 바꿔 당류 0g 표시, 생강 함량 41.49% → <b>51%</b>, 용량 400 → <b>470g</b>(+17.5%). 같은 주 동원 저당 소스도 알룰로스를 썼습니다.",
+      "note": "",
+      "fit": "<span class=\"fitchip on\">품질 적합</span><span class=\"fitchip mid\">기능 보통</span><span class=\"fitchip on\">가격 적합</span>"
+     }
+    ]
+   },
+   {
+    "kind": "timeline",
+    "title": "주간 타임라인 (11/23~11/30)",
+    "tag": "8일",
+    "desc": "11/30은 다음 주(W49) 첫 회차이지만 흐름을 보여 주려 함께 넣었습니다.",
+    "items": [
+     {
+      "date": "2026-11-23 · 음료",
+      "tone": "",
+      "h": "CJ웰케어 &lsquo;키레토 레몬&rsquo; 국내 출시",
+      "html": "155mL·비타민C 1,350mg. 올리브영 온라인 11/23 → 오프라인·코스트코 11/25.",
+      "srcHref": "https://www.foodicon.co.kr/news/articleView.html?idxno=36366",
+      "srcText": "푸드아이콘 2026-11-23"
+     },
+     {
+      "date": "2026-11-25 · 원료",
+      "tone": "proc",
+      "h": "왕느릅나무 — 근력·근기능 이중기능성 (제2026-35호)",
+      "html": "단일 인체시험(24주, 용인세브란스)으로 두 기능성 동시 인정. 저항성 운동 없이 유의 개선(회사 설명).",
+      "srcHref": "https://www.joongang.co.kr/article/25482496",
+      "srcText": "중앙일보 2026-11-27"
+     },
+     {
+      "date": "2026-11-26 · 제도",
+      "tone": "risk",
+      "h": "식품표시광고법 시행규칙 공포 → 11/27 발표",
+      "html": "AI 가상 전문가 처분 신설(15일/7일), 슈링크플레이션 강화, 알레르기 4종(2028), &lsquo;한방&rsquo; 등 표현 기준.",
+      "srcHref": "https://www.yna.co.kr/view/AKR20261127024300017",
+      "srcText": "연합뉴스 2026-11-27"
+     },
+     {
+      "date": "2026-11-26 · 건기식",
+      "tone": "proc",
+      "h": "정관장 에브리타임 — 구강용해필름 추가",
+      "html": "스틱·샷·필름 3제형. 누적 매출 2조원(2012~).",
+      "srcHref": "https://www.newsway.co.kr/news/view?ud=2026112615263443223",
+      "srcText": "뉴스웨이 2026-11-26"
+     },
+     {
+      "date": "2026-11-27 · 회수",
+      "tone": "risk",
+      "h": "&lsquo;더 빼네 샤인머스캣맛&rsquo; 판매 중단·회수",
+      "html": "우유(유당) 미표시. 1,976kg, 소비기한 2028.04.09·06.18.",
+      "srcHref": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791226",
+      "srcText": "식약처 2026-11-27"
+     },
+     {
+      "date": "2026-11-27 · 입법예고",
+      "tone": "proc",
+      "h": "수입식품법 시행규칙 개정안 (공고 제2026-571호)",
+      "html": "건기식 수입업자 인정서·심의필증 보관 의무 삭제, 유통이력 등록기준 매출액→수입액.",
+      "srcHref": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0009&menuKey=33&seq=44331",
+      "srcText": "식약처 2026-11-27"
+     },
+     {
+      "date": "2026-11-29 · 원료",
+      "tone": "proc",
+      "h": "농진청 &lsquo;건강기능식품 소재 디렉토리북&rsquo;",
+      "html": "국산 소재 71종·특허 106건, 20개 기능성 분야.",
+      "srcHref": "https://www.foodicon.co.kr/news/articleView.html?idxno=36485",
+      "srcText": "푸드아이콘 2026-11-29"
+     },
+     {
+      "date": "2026-11-30 · 건기식 (W49)",
+      "tone": "proc",
+      "h": "뉴트리 &lsquo;닥터언 EPA rTG 오메가3 900&rsquo;",
+      "html": "EPA 100%·900mg 1캡슐, 애경바이오팜 원료로 국내 정제.",
+      "srcHref": "https://www.newspim.com/news/view/20261130000165",
+      "srcText": "뉴스핌 2026-11-30"
+     }
+    ]
+   },
+   {
+    "kind": "cards",
+    "cols": 3,
+    "title": "주간 제형 분포 — 열한 갈래",
+    "tag": "해석",
+    "desc": "건수가 아니라 분포입니다. 제형별 시장 규모는 여전히 미확인입니다.",
+    "items": [
+     {
+      "pill": "고체",
+      "pcls": "i",
+      "h": "정제 · 캡슐 · 이중제형 · 필름",
+      "html": "1정 15중 복합(뉴온), 성별·연령 맞춤 정제(센트룸 플러스+), 액상+정제 듀얼캡(보고신약), 구강용해필름(정관장). <b>한 알·한 장</b>으로 끝내는 쪽입니다.",
+      "note": "",
+      "fit": ""
+     },
+     {
+      "pill": "분말·스틱",
+      "pcls": "g",
+      "h": "분말스틱 · 원물 스틱 · 저당생식",
+      "html": "누룽지맛 PS 분말스틱(안국약품), 통고구마 스틱 70kcal(CJ), 저당생식(NS홈쇼핑), 크레아틴 5g×30포(아이허브 신상). <b>물 없이 뜯는</b> 제형이 계속 늘고 있습니다.",
+      "note": "",
+      "fit": ""
+     },
+     {
+      "pill": "액상·음료",
+      "pcls": "i",
+      "h": "액상 · 청 · 병음료 · 단백질 음료",
+      "html": "홍삼 에너지 샷, 155mL 키레토, 350mL 단백질 40g(빙그레), 300mL 환자식(당플랜 BIG), 470g 생강청(시골아이). <b>한 번에 마시는 양을 정하는</b> 쪽입니다.",
+      "note": "",
+      "fit": ""
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "title": "신제품 축의 한계",
+    "items": [
+     "14건은 <b>언론·보도자료로 확인된 것</b>입니다. 다이소·편의점·약국 매장 진열 시점은 확인하지 않았습니다.",
+     "11/25~26 <b>품목제조신고</b> 신규 건은 &lsquo;신고&rsquo;이지 &lsquo;출시&rsquo;가 아닙니다. 이번 주간 집계의 14건에는 <b>보도된 신제품만</b> 넣고, 신고 건은 별도로 다뤘습니다.",
+     "<b>가격은 14건 모두 미확인</b>입니다. 다이소·홈쇼핑·약국 전용 라인은 판매가를 공개하지 않습니다.",
+     "안국약품 다이소 2종은 2회차(11/26)에 이미 다룬 건이라 <b>중복 집계하지 않았습니다</b>."
+    ]
+   }
+  ],
+  "market": [
+   {
+    "kind": "timeline",
+    "title": "주간 규제 흐름 — 확정 1 · 예고 2 · 회수 1",
+    "tag": "11/23~27",
+    "desc": "이번 주는 &lsquo;확정&rsquo;보다 &lsquo;예고&rsquo;가 많은 주였습니다. 빨간 점은 단속·회수, 남색 점은 절차.",
+    "items": [
+     {
+      "date": "2026-11-23 · 입법예고",
+      "tone": "proc",
+      "h": "건기식법 시행규칙 — 영문 영업허가증 3일 발급",
+      "html": "대상 5개 업종(제조·벤처·일반판매·유통전문·맞춤형). 소분 시 시험성적서 재사용도 포함. 의견 <b>2027-01-04</b>까지.",
+      "srcHref": "https://brix20.com/daily/%EA%B1%B4%EA%B0%95%EA%B8%B0%EB%8A%A5%EC%8B%9D%ED%92%88-%EC%98%81%EB%AC%B8-%EC%98%81%EC%97%85%ED%97%88%EA%B0%80%EC%A6%9D-3%EC%9D%BC-%EB%B0%9C%EA%B8%89-%EC%9E%85%EB%B2%95%EC%98%88%EA%B3%A0",
+      "srcText": "브릭스20 2026-11-28"
+     },
+     {
+      "date": "2026-11-26 · 공포",
+      "tone": "risk",
+      "h": "식품표시광고법 시행규칙 개정·공포",
+      "html": "AI 가상 전문가 처분 신설, 슈링크플레이션 강화, 알레르기 4종 추가, &lsquo;한방&rsquo; 등 표현 기준 명확화.",
+      "srcHref": "https://www.yna.co.kr/view/AKR20261127024300017",
+      "srcText": "연합뉴스 2026-11-27"
+     },
+     {
+      "date": "2026-11-27 · 시행",
+      "tone": "risk",
+      "h": "법률 제8조 제1항 제11호 시행 — 형사처벌 개시",
+      "html": "AI 가상 전문가 추천·보증 광고 금지. 5년 이하 징역 또는 5,000만원. 행정처분은 1차 영업정지 <b>15일(제조·유통전문·수입) / 7일(판매업)</b>.",
+      "srcHref": "https://ffhub.kr/posts/ai-virtual-expert-food-ad-ban-2026/",
+      "srcText": "Functional Food Hub 2026-11-24"
+     },
+     {
+      "date": "2026-11-27 · 회수",
+      "tone": "risk",
+      "h": "&lsquo;더 빼네 샤인머스캣맛&rsquo; — 우유(유당) 미표시",
+      "html": "1,976kg, 경인식약청. <b>현행 기준 위반</b>이며 2028년 4종 추가와 무관.",
+      "srcHref": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791226",
+      "srcText": "식약처 2026-11-27"
+     },
+     {
+      "date": "2026-11-27 · 입법예고",
+      "tone": "proc",
+      "h": "수입식품법 시행규칙 개정안 (공고 제2026-571호)",
+      "html": "인정서·심의필증 보관 의무 삭제, 유통이력 등록기준 수입액 전환, 조건부 수입신고 5년 기준. 의견 <b>2027-01-06</b>까지.",
+      "srcHref": "https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0009&menuKey=33&seq=44331",
+      "srcText": "식약처 2026-11-27"
+     },
+     {
+      "date": "2026-11-29 · 신설 기능성",
+      "tone": "proc",
+      "h": "가자추출물 다리 부기 — 첫 제품 신고",
+      "html": "2026년 신설 기능성. 인정 원료는 AyuFlex® 하나, 11월 3주에 관절+부기 두 기능성 표시 제품이 신고됐습니다.",
+      "srcHref": "https://ffhub.kr/posts/leg-swelling-functional-ingredient-terminalia/",
+      "srcText": "Functional Food Hub 2026-11-29"
+     }
+    ]
+   },
+   {
+    "kind": "cards",
+    "cols": 3,
+    "title": "주간 원료 — 국산 자원 3건",
+    "tag": "11/25~29",
+    "items": [
+     {
+      "pill": "근력",
+      "pcls": "g",
+      "h": "왕느릅나무 — 제2026-35호",
+      "html": "<div class=\"kv\"><span class=\"k\">기능성</span><span class=\"v\">근력 유지 · 근기능 유지</span></div><div class=\"kv\"><span class=\"k\">시험</span><span class=\"v\">24주 (용인세브란스 정형외과)</span></div><p class=\"note\" style=\"margin-top:8px\">저항성 운동을 병행하지 않은 조건에서 유의 개선(회사 설명). 국내 자생 산림바이오 원료로는 첫 이중기능성. <b>시니어 캡슐·정</b> 라인의 새 축입니다.</p>",
+      "note": "",
+      "fit": ""
+     },
+     {
+      "pill": "혈당",
+      "pcls": "i",
+      "h": "문경 오미자·콩 — 제2026-11호",
+      "html": "<div class=\"kv\"><span class=\"k\">기능성</span><span class=\"v\">식후 혈당 상승 억제</span></div><div class=\"kv\"><span class=\"k\">권한</span><span class=\"v\">2039-11까지 전용실시권</span></div><p class=\"note\" style=\"margin-top:8px\">11/27 한국식품연구원과 기술이전. 미국·베트남 등록, EU 출원. <b>일반식품 기능성 표시</b>까지 활용 가능성을 시가 명시했습니다. 대표적인 &lsquo;지자체 주도 원료&rsquo; 모델입니다.</p>",
+      "note": "",
+      "fit": ""
+     },
+     {
+      "pill": "기억력",
+      "pcls": "i",
+      "h": "전북 천마 — 제2026-34호",
+      "html": "<div class=\"kv\"><span class=\"k\">기능성</span><span class=\"v\">기억력 개선</span></div><div class=\"kv\"><span class=\"k\">1일</span><span class=\"v\">500mg</span></div><p class=\"note\" style=\"margin-top:8px\">12주 인체시험(분석 76명) MoCA-K <b>+0.72</b> vs 위약 <b>+0.13</b>. 메가쇼에서 단백바·쉐이크 시제품 소비자 조사 400건 이상 — <b>이 제품들은 건기식이 아닙니다</b>.</p>",
+      "note": "",
+      "fit": ""
+     }
+    ]
+   },
+   {
+    "kind": "html",
+    "title": "원문 링크",
+    "html": "<div class=\"card\"><p class=\"srcs\"><a href=\"https://www.yna.co.kr/view/AKR20261127024300017\" target=\"_blank\" rel=\"noopener\">알레르기 4종 추가…시행규칙 개정·공포 (연합뉴스 2026-11-27)</a><br><a href=\"https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791226\" target=\"_blank\" rel=\"noopener\">알레르기 미표시 건강기능식품 회수 (식약처 2026-11-27)</a><br><a href=\"https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0009&menuKey=33&seq=44331\" target=\"_blank\" rel=\"noopener\">수입식품법 시행규칙 개정안 입법예고 (공고 제2026-571호)</a><br><a href=\"https://brix20.com/daily/%EA%B1%B4%EA%B0%95%EA%B8%B0%EB%8A%A5%EC%8B%9D%ED%92%88-%EC%98%81%EB%AC%B8-%EC%98%81%EC%97%85%ED%97%88%EA%B0%80%EC%A6%9D-3%EC%9D%BC-%EB%B0%9C%EA%B8%89-%EC%9E%85%EB%B2%95%EC%98%88%EA%B3%A0\" target=\"_blank\" rel=\"noopener\">건기식 영문 영업허가증 3일 발급 개정안 (브릭스20)</a><br><a href=\"https://www.joongang.co.kr/article/25482496\" target=\"_blank\" rel=\"noopener\">왕느릅나무 근력·근기능 이중기능성 (중앙일보 2026-11-27)</a><br><a href=\"https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092503\" target=\"_blank\" rel=\"noopener\">문경 오미자·콩 복합물 특허 전용실시권 (경북일보 2026-11-29)</a><br><a href=\"https://www.foodicon.co.kr/news/articleView.html?idxno=36485\" target=\"_blank\" rel=\"noopener\">농진청 건기식 소재 디렉토리북 (푸드아이콘 2026-11-29)</a><br><a href=\"https://www.kpanews.co.kr/news/articleView.html?idxno=550253\" target=\"_blank\" rel=\"noopener\">팜엑스포 — 유한양행 실속형 건기식 12종 (약사공론 2026-11-29)</a></p></div>"
+   },
+   {
+    "kind": "list",
+    "title": "이 탭에서 확인하지 못한 것",
+    "items": [
+     "<b>시행규칙 별표 7 최종 조문</b> — 처분 일수는 보도·발표 기준입니다. 관보 원문은 열어 대조하지 않았습니다.",
+     "<b>두 입법예고안의 확정 여부</b> — 수입식품법(의견 2027-01-06)·건기식법(2027-01-04) 모두 확정 전입니다.",
+     "<b>회수 진행률·반품 기한</b> — 식약처 발표에 회수량·회수율·기한이 없습니다.",
+     "<b>유한양행 실속형 12종의 가격</b> — 팜엑스포 전시 기준이며, 약국 판매가·출시일은 미확인입니다."
+    ]
+   }
+  ],
+  "youtube": [
+   {
+    "kind": "bars",
+    "title": "주간 화제 영상 — 조회 성장",
+    "tag": "11/25 → 11/30",
+    "desc": "회차별 조회 표시값을 직접 비교했습니다. 새 영상의 등장보다 <b>이미 올라온 영상의 누적</b>이 순위를 만든 주였습니다.",
+    "items": [
+     {
+      "label": "약들약 — 코스트코 영양제 최고의 제품",
+      "small": "9.9만 → 40만 (3회 관측)",
+      "val": "약 40만",
+      "w": 100,
+      "tone": "",
+      "valSub": "조회"
+     },
+     {
+      "label": "리틀약사 — 밀크씨슬 함량·순도·원료사 비교",
+      "small": "신규 2.7만 → 6.3만",
+      "val": "약 6.3만",
+      "w": 16,
+      "tone": "indigo",
+      "valSub": "조회"
+     },
+     {
+      "label": "심톨 — NMN 셀글로우",
+      "small": "2.9만 → 3.4만",
+      "val": "약 3.4만",
+      "w": 8.5,
+      "tone": "indigo",
+      "valSub": "조회"
+     },
+     {
+      "label": "아름약사 — 혈당 관리 성분 5가지",
+      "small": "2.3천 → 1.4만 (약 6배)",
+      "val": "약 1.4만",
+      "w": 3.5,
+      "tone": "amber",
+      "valSub": "조회"
+     },
+     {
+      "label": "다이소 영양제 Shorts (2건)",
+      "small": "236만 · 212만 (전주 누적)",
+      "val": "200만+",
+      "w": 100,
+      "tone": "amber",
+      "valSub": "조회"
+     }
+    ],
+    "note": "코스트코 영상은 <b>사흘 만에 네 배</b>(9.9만 → 21만 → 40만)가 됐습니다. 다이소 Shorts(전주 확인)와 함께 <b>가격 비교 콘텐츠</b>가 이 주의 1번 자리를 나눠 가졌습니다."
+   },
+   {
+    "kind": "cards",
+    "cols": 2,
+    "title": "주간 결론 두 가지",
+    "tag": "해석",
+    "items": [
+     {
+      "pill": "가성비",
+      "pcls": "g",
+      "h": "&lsquo;어디서 사면 안 속나&rsquo;가 수요의 입구입니다",
+      "html": "코스트코·다이소 콘텐츠가 상위를 독점했습니다. 같은 주에 네이버 랭킹 상위 5건이 <b>전부 광고</b>로 마감한 것은 우연이 아닙니다 — <b>노출을 믿기 어려워질수록 사람은 가격 비교 영상으로 갑니다</b>. 아하핏 콘텐츠의 첫 질문은 &lsquo;좋은 성분&rsquo;이 아니라 &lsquo;같은 성분을 어디서 얼마에&rsquo;가 되어야 합니다.",
+      "note": "",
+      "fit": ""
+     },
+     {
+      "pill": "간·혈당",
+      "pcls": "i",
+      "h": "&lsquo;내 숫자&rsquo;로 말하는 콘텐츠가 계속 큽니다",
+      "html": "밀크씨슬(순도·원료사)과 혈당(공복·식후)이 이번 주 가장 빠르게 자란 소재입니다. 데이터랩에서도 <b>베르베린 10위</b>가 같은 축이고, 원료 뉴스의 &lsquo;식후 혈당&rsquo;(오미자)과 방향이 겹칩니다. <b>간 수치·혈당</b>은 다음 주에도 볼 축입니다.",
+      "note": "",
+      "fit": ""
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "title": "이 탭의 한계",
+    "items": [
+     "조회수는 조회 시점 표시값의 약값입니다. 순위는 &lsquo;관련도 상위&rsquo; 노출 순서이며 조회수 정렬이 아닙니다.",
+     "&lsquo;이번 주·최근 업로드&rsquo; 필터로 좁혀 봤기 때문에 3~4주 전 누적 상위 영상과 직접 비교할 수 없습니다.",
+     "<b>인스타그램·틱톡 국내 해시태그 실측은 한 주 내내 수집하지 못했습니다.</b> 유튜브로 대체했습니다.",
+     "다이소 Shorts 2건은 <b>전주(11/26~27) 확인값</b>이며, 이번 주 재조회값이 아닙니다."
+    ]
+   }
+  ],
+  "rank": [
+   {
+    "kind": "keywords",
+    "title": "주중 검색어 순위 변화 — 1회차 → 3회차",
+    "tag": "11/25 → 11/27",
+    "desc": "네이버 데이터랩 쇼핑인사이트(식품&gt;건강식품) TOP 20을 회차별로 직접 조회해 비교했습니다. 표시된 ▲▼는 1회차(11/25) 대비 3회차(11/27) 변동입니다.",
+    "items": [
+     {
+      "r": 1,
+      "k": "오메가3",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 2,
+      "k": "젖산마그네슘",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 3,
+      "k": "마그네슘",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 4,
+      "k": "유산균",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 5,
+      "k": "비타민C",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 6,
+      "k": "매스틱",
+      "key": 1,
+      "tag": "유지"
+     },
+     {
+      "r": 7,
+      "k": "콘드로이친",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 8,
+      "k": "멜라토닌",
+      "key": 1,
+      "tag": "▲2"
+     },
+     {
+      "r": 9,
+      "k": "뉴케어구수한맛",
+      "key": 0,
+      "tag": "▲2"
+     },
+     {
+      "r": 10,
+      "k": "비타민D",
+      "key": 0,
+      "tag": "▼2"
+     },
+     {
+      "r": 11,
+      "k": "베르베린",
+      "key": 1,
+      "tag": "▼2"
+     },
+     {
+      "r": 12,
+      "k": "포스파티딜세린",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 13,
+      "k": "뉴케어",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 14,
+      "k": "하스카프베리",
+      "key": 0,
+      "tag": "▲3"
+     },
+     {
+      "r": 15,
+      "k": "카무트효소",
+      "key": 0,
+      "tag": "▼1"
+     },
+     {
+      "r": 16,
+      "k": "루테인",
+      "key": 0,
+      "tag": "▼1"
+     },
+     {
+      "r": 17,
+      "k": "삼백초",
+      "key": 0,
+      "tag": "▼1"
+     },
+     {
+      "r": 18,
+      "k": "캡슐레이션효소",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 19,
+      "k": "커큐민",
+      "key": 0,
+      "tag": "유지"
+     },
+     {
+      "r": 20,
+      "k": "NMN",
+      "key": 1,
+      "tag": "유지"
+     }
+    ],
+    "note": "<b>상위 7위는 사흘 내내 그대로였습니다.</b> 실제로 움직인 것은 8~11위와 14~17위입니다 — 멜라토닌·뉴케어구수한맛이 나란히 <b>▲2</b>(수면·환자식), 비타민D·베르베린이 <b>▼2</b>(면역·혈당). 하스카프베리가 17→14(<b>▲3</b>)로 이번 주 최대 상승입니다. 20위는 11/26에 &lsquo;뼈엔엠비피mbp&rsquo;가 들어왔다가 11/27에 NMN으로 돌아왔습니다."
+   },
+   {
+    "kind": "cards",
+    "cols": 2,
+    "title": "주간 커머스 결산",
+    "tag": "2026-11-25~30",
+    "items": [
+     {
+      "pill": "쿠팡",
+      "pcls": "g",
+      "h": "한 번 재편되고, 사흘 굳었습니다",
+      "html": "11/25 상위는 프로메가 · 종근당 칼슘 · 덴마크 유산균 순이었는데, 11/26 <b>고려은단 비타민C가 2위로 진입</b>하며 구성이 재편됐습니다. 이후 11/26~11/30 <b>세 회차 연속 같은 구성·순서</b>입니다. 이 기간 변한 것은 가격(±1%)과 리뷰 수(하루 수백 건)뿐입니다.",
+      "note": "",
+      "fit": ""
+     },
+     {
+      "pill": "네이버",
+      "pcls": "r",
+      "h": "랭킹이 아니라 광고 슬롯을 보는 화면입니다",
+      "html": "1위 SKU가 매일 바뀌었습니다 — 마이파우치(11/25) → 오쏘몰(11/26) → 여에스더(11/27) → 여에스더(11/30). 11/30에는 <b>상위 5건 전부에 광고 표기</b>가 붙었습니다. 회차 간 <b>상품 순위 비교가 성립하지 않는 화면</b>이므로, 이 축은 &lsquo;어떤 브랜드가 노출을 사는가&rsquo;로만 읽습니다.",
+      "note": "",
+      "fit": ""
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "title": "랭킹 탭에서 확인하지 못한 것",
+    "items": [
+     "<b>쿠팡 카테고리(건강식품) 랭킹</b> — &lsquo;영양제&rsquo; 판매량순 검색 결과로 대체했습니다. 같은 화면이라 회차 간 비교는 유효합니다.",
+     "<b>아이허브 일간 순위</b> — 국내몰 홈 캐러셀 순서만 확인해 주간 변동을 산출하지 않았습니다.",
+     "데이터랩은 기간별 TOP 500만 제공하고 변동 표시가 없어, <b>회차별 조회값을 직접 비교</b>했습니다. 30일 이동 창이라 창 이동 효과가 섞여 있습니다.",
+     "<b>네이버 &lsquo;많이 본&rsquo;·네이버+ 스토어</b> — 이번 주 미조회."
+    ]
+   }
+  ]
+ },
+ "footer": {
+  "sources": [
+   "정책 — <a href=\"https://www.yna.co.kr/view/AKR20261127024300017\" target=\"_blank\" rel=\"noopener\">연합뉴스 2026-11-27(시행규칙 공포)</a> · <a href=\"https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0009&menuKey=33&seq=44331\" target=\"_blank\" rel=\"noopener\">식약처 공고 제2026-571호</a> · <a href=\"https://brix20.com/daily/%EA%B1%B4%EA%B0%95%EA%B8%B0%EB%8A%A5%EC%8B%9D%ED%92%88-%EC%98%81%EB%AC%B8-%EC%98%81%EC%97%85%ED%97%88%EA%B0%80%EC%A6%9D-3%EC%9D%BC-%EB%B0%9C%EA%B8%89-%EC%9E%85%EB%B2%95%EC%98%88%EA%B3%A0\" target=\"_blank\" rel=\"noopener\">건기식법 개정안(11/23)</a>",
+   "회수 — <a href=\"https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791226\" target=\"_blank\" rel=\"noopener\">식약처 보도참고 2026-11-27(더 빼네 샤인머스캣맛)</a>",
+   "원료 — 중앙일보 2026-11-27(왕느릅나무 제2026-35호) · 경북일보 2026-11-29(오미자 제2026-11호) · 한국농어민뉴스(천마 제2026-34호) · 푸드아이콘 2026-11-29(농진청 디렉토리북) · FFH 2026-11-29(가자추출물 다리 부기)",
+   "신제품 — 뉴스웨이(정관장 필름) · 로이슈(솔티스) · CJ제일제당·푸드아이콘(맛고구마) · 푸드아이콘(키레토 레몬) · 바이오타임즈(쌍화생강청) · 비즈트리뷴(고칼슘 치즈·저당 소스) · 신메뉴(밤라떼) · 뉴스핌(닥터언 EPA) · 제2회차 리포트(뉴온·안국약품·보고신약·센트룸·셀렉스·NS홈쇼핑)",
+   "채널 — 약사공론 2026-11-29(팜엑스포·유한양행 실속형 12종) · 서울경제 2026-11-30(CJ 흑삼 B2B) · 전자신문 2026-11-29(특수의료용도식품)",
+   "검색·커머스 — 네이버 데이터랩 쇼핑인사이트(2026-11-25·26·27·29 회차별 조회) · 쿠팡 &lsquo;영양제&rsquo; 판매량순(11/25~11/30) · 네이버 가격비교 랭킹순(11/25~11/30) · kr.iherb.com(11/27·11/30)",
+   "유튜브 — 11/25~11/30 조회, &lsquo;영양제 추천&rsquo; · 이번 주·최근 업로드 노출 순서(조회수는 표시값 약값)"
+  ],
+  "about": "<b>2026-W48(2026-11-23~11-29) 첫 주간 리포트.</b> 이 기간 7일 가운데 <b>일일 리포트가 있는 날은 11/25·26·27 사흘</b>입니다(브리핑은 주말·공휴일 제외, 1회차가 11/25). 11/23~24·11/28~29는 일일 리포트 없이 보도 기사로만 보강했으므로, 이 리포트의 &lsquo;주간 수치&rsquo;는 <b>사흘 집계 + 주말 보도</b>를 합친 값입니다. 가격·리뷰수·조회수는 조회 시점 값이며, 확인하지 못한 항목은 &lsquo;미확인&rsquo;으로 남겼습니다. 원본은 <code>data/weekly/2026-W48.json</code>이고, 근거가 된 일일 리포트는 <code>data/daily/2026-11-25.json</code>·<code>26</code>·<code>27</code>·<code>30</code>입니다.",
+  "next": "다음 주간 리포트: 2026-12-07(월), 대상 주 W49(11/30~12/6). 보완: ① 두 입법예고안 확정 여부 ② 국산 원료(왕느릅나무·오미자·천마) 첫 완제품 추적 ③ 12/1 건기식 11월 수출 잠정치 ④ 월간 리포트(12/1, 2026-11) 생성과의 중복 정리 ⑤ 인스타·틱톡 실측."
+ }
+}
