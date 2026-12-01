@@ -538,8 +538,8 @@ addEventListener("unhandledrejection", function (e) {
   var PERIODS = ["daily", "weekly", "monthly"];
   var WK = ["일", "월", "화", "수", "목", "금", "토"];
   var EXPECT = {
-    weekly: { first: "2026-11-30", note: "매주 월요일" },
-    monthly: { first: "2026-12-01", note: "매월 1일" }
+    weekly: { first: "2026-W48", note: "매주 월요일" },
+    monthly: { first: "2026-11", note: "매월 1일" }
   };
 
   var state = {
@@ -1001,13 +1001,13 @@ addEventListener("unhandledrejection", function (e) {
     var dCount = listFor("daily").length;
     var label = period === "weekly" ? "주간 리포트" : "월간 리포트";
     var ico = period === "weekly" ? "🗓" : "📅";
-    var text = "주간 리포트는 매주 월요일(첫 리포트: 2026-11-30 예정), 월간 리포트는 매월 1일(첫 리포트: 2026-12-01 예정)에 누적 일일 데이터를 바탕으로 자동 생성됩니다";
+    var text = "주간 리포트는 매주 월요일, 월간 리포트는 매월 1일에 누적 일일 데이터를 바탕으로 자동 생성됩니다";
     var exp = EXPECT[period];
     $("reportView").innerHTML = '<div class="state">' +
       '<div class="ico">' + ico + "</div><h2>" + label + " — 아직 누적된 데이터가 없습니다</h2>" +
       "<p>" + text + ".</p>" +
       '<div class="future"><span>' + (period === "weekly" ? "매주 월요일" : "매월 1일") + " 자동 집계</span>" +
-      "<span>첫 리포트 " + exp.first + " 예정</span></div>" +
+      "<span>첫 리포트 " + exp.first + "</span></div>" +
       '<div class="meta">현재 누적: 일일 ' + dCount + "일 · 주간 " + listFor("weekly").length + "건 · 월간 " + listFor("monthly").length + "건</div>" +
       '<button type="button" class="btn" id="goDaily">최신 일일 리포트 보기</button></div>';
     var btn = $("goDaily");
