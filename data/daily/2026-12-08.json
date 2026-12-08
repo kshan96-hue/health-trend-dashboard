@@ -288,7 +288,7 @@
       "pill": "OTC · 약국",
       "pcls": "",
       "h": "광동제약 &lsquo;메가온&rsquo; 3종",
-      "html": "<p class=\"kv\"><span class=\"k\">보도</span><span class=\"v\">2026-12-07 (약업신문)</span></p><p class=\"kv\"><span class=\"k\">구분</span><span class=\"v\">일반의약품(OTC) — 건강기능식품 아님</span></p><p class=\"kv\"><span class=\"k\">제형</span><span class=\"v\">정제 — 전 품목 1일 1회 1정 · 120정(60정×2병)</span></p><p class=\"kv\"><span class=\"k\">구성</span><span class=\"v\">프로맥스(활성형 B군 4종+UDCA 60mg+크롬·타우린)</span></p><p class=\"kv\"><span class=\"k\"></span><span class=\"v\">플러스(벤포티아민 100mg+B군 8종+비타민C·아연·UDCA)</span></p><p class=\"kv\"><span class=\"k\"></span><span class=\"v\">엠지액티브(산화마그네슘+글리세로인산마그네슘 100mg+메코발라민·E)</span></p><p class=\"kv\"><span class=\"k\">채널</span><span class=\"v\">약국 (처방전 없이 구매)</span></p><p class=\"kv\"><span class=\"k\">가격</span><span class=\"v\">미확인</span></p><p><b>읽는 법</b> — 건기식이 아니라 <b>약국 OTC</b>이지만, &lsquo;1일 1정&rsquo;과 &lsquo;증상별 3종&rsquo;이라는 설계가 건기식 진열대와 정면으로 겹칩니다. 특히 <b>엠지액티브</b>는 액상 마그네슘 유행의 약국 쪽 대응으로 읽힙니다.</p>"
+      "html": "<p class=\"kv\"><span class=\"k\">보도</span><span class=\"v\">2026-12-07 (약업신문)</span></p><p class=\"kv\"><span class=\"k\">구분</span><span class=\"v\">일반의약품(OTC) — 건강기능식품 아님</span></p><p class=\"kv\"><span class=\"k\">제형</span><span class=\"v\">정제 — 전 품목 1일 1회 1정 · 120정(60정×2병)</span></p><p class=\"kv\"><span class=\"k\">구성</span><span class=\"v\">프로맥스(활성형 B군 4종+UDCA 60mg+크롬·타우린)</span></p><p class=\"kv\"><span class=\"k\">구성</span><span class=\"v\">플러스(벤포티아민 100mg+B군 8종+비타민C·아연·UDCA)</span></p><p class=\"kv\"><span class=\"k\">구성</span><span class=\"v\">엠지액티브(산화마그네슘+글리세로인산마그네슘 100mg+메코발라민·E)</span></p><p class=\"kv\"><span class=\"k\">채널</span><span class=\"v\">약국 (처방전 없이 구매)</span></p><p class=\"kv\"><span class=\"k\">가격</span><span class=\"v\">미확인</span></p><p><b>읽는 법</b> — 건기식이 아니라 <b>약국 OTC</b>이지만, &lsquo;1일 1정&rsquo;과 &lsquo;증상별 3종&rsquo;이라는 설계가 건기식 진열대와 정면으로 겹칩니다. 특히 <b>엠지액티브</b>는 액상 마그네슘 유행의 약국 쪽 대응으로 읽힙니다.</p>"
      }
     ]
    },
@@ -746,9 +746,9 @@
    },
    {
     "kind": "ranktables",
-    "title": "쿠팡 판매량순 · 네이버 랭킹순 · 아이허브 베스트셀러",
+    "title": "쿠팡 판매량순 · 네이버 랭킹순",
     "tag": "2026-12-08 조회",
-    "desc": "쿠팡은 &lsquo;영양제&rsquo; 검색 <b>판매량순</b>, 네이버는 &lsquo;영양제&rsquo; 가격비교 <b>네이버 랭킹순</b>입니다. 산정 기준이 달라 표 사이의 순위를 서로 비교하지 않습니다.",
+    "desc": "쿠팡은 &lsquo;영양제&rsquo; 검색 <b>판매량순</b>, 네이버는 &lsquo;영양제&rsquo; 가격비교 <b>네이버 랭킹순</b>입니다. 산정 기준이 달라 표 사이의 순위를 서로 비교하지 않습니다. <b>아이허브는 이번 조회에서 접속이 실패</b>해 표를 넣지 않았습니다.",
     "tables": [
      {
       "id": "rkCoupang",
