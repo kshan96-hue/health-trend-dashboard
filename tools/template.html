@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>건강기능식품 시장 트렌드 대시보드</title>
-<meta name="description" content="일일·주간·월간으로 누적되는 건강기능식품 시장·규제·제형·유튜브·검색·커머스 랭킹 대시보드. 아하핏 적합함(품질·기능·가격) 기준.">
+<title>🍽️ 식품트렌드 대시보드</title>
+<meta name="description" content="일일·주간·월간으로 누적되는 식품업계 전반(일반·가공식품, 음료·주류, HMR·외식, 디저트·제과, 원료·소재, 건기식)의 시장·규제·신제품·유튜브·검색·커머스 랭킹 대시보드.">
 <meta name="robots" content="noindex,nofollow">
 <style>
 :root{
@@ -459,7 +459,7 @@ footer h3{font-size:13px;font-weight:800;letter-spacing:.04em;color:var(--muted)
 <header class="top">
   <div class="wrap top-inner">
     <div class="eyebrow" id="eyebrow"><span class="dot"></span>불러오는 중…</div>
-    <h1 id="pageTitle">💊 건강기능식품 시장 트렌드 대시보드</h1>
+    <h1 id="pageTitle">🍽️ 식품트렌드 대시보드</h1>
     <p class="lede" id="lede"></p>
     <div class="badges" id="badges"></div>
   </div>
@@ -616,7 +616,7 @@ addEventListener("unhandledrejection", function (e) {
       return '<span class="badge' + (b.tone === "strong" ? " strong" : "") + '"><strong>' + b.text + "</strong>" +
         (b.sub ? "<small>" + b.sub + "</small>" : "") + "</span>";
     }).join("");
-    document.title = "건강기능식품 시장 트렌드 대시보드 (" + rep.date + ")";
+    document.title = "식품트렌드 대시보드 (" + rep.date + ")";
   }
   function renderFooter(rep) {
     var f = (rep && rep.footer) || {};
@@ -993,8 +993,8 @@ addEventListener("unhandledrejection", function (e) {
   function renderPeriodHeader(period) {
     var label = period === "weekly" ? "주간 리포트" : "월간 리포트";
     $("eyebrow").innerHTML = '<span class="dot"></span>' + label + " · 누적 대기";
-    $("pageTitle").innerHTML = '💊 건강기능식품 시장 트렌드 대시보드 <span style="color:#0f766e">(' + label + ")</span>";
-    document.title = "건강기능식품 시장 트렌드 대시보드 (" + label + ")";
+    $("pageTitle").innerHTML = '🍽️ 식품트렌드 대시보드 <span style="color:#0f766e">(' + label + ")</span>";
+    document.title = "식품트렌드 대시보드 (" + label + ")";
   }
 
   function renderPlaceholder(period) {
