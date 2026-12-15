@@ -790,12 +790,14 @@ addEventListener("unhandledrejection", function (e) {
       (b.callout ? '<div class="callout info" style="margin-top:14px">' + b.callout + "</div>" : "") + "</div>";
   }
 
+  var KW_SEQ = 0;
   function blockKeywords(b) {
-    return '<div class="card"><div class="search">' +
-      '<input type="text" id="kwSearch" placeholder="키워드 검색 (예: 마그네슘, 베르베린)" aria-label="인기검색어 필터">' +
-      '<label class="chk"><input type="checkbox" id="kwOnlyKey">핵심 키워드만</label>' +
-      '<span class="count" id="kwCount"></span></div>' +
-      '<div class="kws" id="kwList">' + b.items.map(function (k) {
+    var uid = "kw" + (++KW_SEQ);
+    return '<div class="card" data-kwcard="' + uid + '"><div class="search">' +
+      '<input type="text" id="' + uid + 'Search" data-kwsearch placeholder="키워드 검색 (예: 마그네슘, 베르베린)" aria-label="인기검색어 필터">' +
+      '<label class="chk"><input type="checkbox" id="' + uid + 'Only" data-kwonly>핵심 키워드만</label>' +
+      '<span class="count" data-kwcount></span></div>' +
+      '<div class="kws" data-kwlist>' + b.items.map(function (k) {
         return '<div class="kw' + (k.key ? " key" : "") + '" data-kw="' + k.k + '" data-key="' + k.key + '">' +
           '<span class="r">' + k.r + '</span><span class="k">' + k.k + "</span>" +
           (k.tag ? '<span class="tag">' + k.tag + "</span>" : "") + "</div>";
@@ -1016,23 +1018,27 @@ addEventListener("unhandledrejection", function (e) {
 
   /* ---------------- filters ---------------- */
   function bindFilters() {
-    var kwSearch = $("kwSearch"), kwOnly = $("kwOnlyKey"), kwCount = $("kwCount");
-    var kwItems = Array.prototype.slice.call(document.querySelectorAll("#kwList .kw"));
-    function filterKeywords() {
-      var q = (kwSearch ? kwSearch.value : "").trim().toLowerCase();
-      var onlyKey = kwOnly ? kwOnly.checked : false;
-      var shown = 0;
-      kwItems.forEach(function (el) {
-        var text = (el.getAttribute("data-kw") || "").toLowerCase();
-        var isKey = el.getAttribute("data-key") === "1";
-        var ok = (q === "" || text.indexOf(q) !== -1) && (!onlyKey || isKey);
-        if (ok) { el.removeAttribute("hidden"); shown++; } else { el.setAttribute("hidden", ""); }
-      });
-      if (kwCount) kwCount.textContent = shown + " / " + kwItems.length + "개 표시";
-    }
-    if (kwSearch) kwSearch.addEventListener("input", filterKeywords);
-    if (kwOnly) kwOnly.addEventListener("change", filterKeywords);
-    if (kwItems.length) filterKeywords();
+    Array.prototype.slice.call(document.querySelectorAll("[data-kwcard]")).forEach(function (card) {
+      var kwSearch = card.querySelector("[data-kwsearch]");
+      var kwOnly = card.querySelector("[data-kwonly]");
+      var kwCount = card.querySelector("[data-kwcount]");
+      var kwItems = Array.prototype.slice.call(card.querySelectorAll("[data-kwlist] .kw"));
+      function filterKeywords() {
+        var q = (kwSearch ? kwSearch.value : "").trim().toLowerCase();
+        var onlyKey = kwOnly ? kwOnly.checked : false;
+        var shown = 0;
+        kwItems.forEach(function (el) {
+          var text = (el.getAttribute("data-kw") || "").toLowerCase();
+          var isKey = el.getAttribute("data-key") === "1";
+          var ok = (q === "" || text.indexOf(q) !== -1) && (!onlyKey || isKey);
+          if (ok) { el.removeAttribute("hidden"); shown++; } else { el.setAttribute("hidden", ""); }
+        });
+        if (kwCount) kwCount.textContent = shown + " / " + kwItems.length + "개 표시";
+      }
+      if (kwSearch) kwSearch.addEventListener("input", filterKeywords);
+      if (kwOnly) kwOnly.addEventListener("change", filterKeywords);
+      if (kwItems.length) filterKeywords();
+    });
 
     var rkSearch = $("rkSearch"), rkCount = $("rkCount"), rkEmpty = $("rkEmpty");
     var rows = Array.prototype.slice.call(document.querySelectorAll("tr[data-ch]"));
